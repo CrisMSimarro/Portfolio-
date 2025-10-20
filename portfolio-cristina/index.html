@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cristina Martínez — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio de Cristina Martínez. Web developer."
+    />
+    <link rel="stylesheet" href="/portfolio-cristina/css/styles.css" />
+    <link rel="preload" as="image" href="assets/hero-photo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Principal">
+        <a class="logo" href="#home">Cristina Martínez</a>
+        <button class="nav__toggle" aria-expanded="false" aria-controls="menu">
+          Menú
+        </button>
+        <ul id="menu" class="nav__list">
+          <li><a href="#about">Sobre mi</a></li>
+          <li><a href="#skills">Skils</a></li>
+          <li><a href="#xp">Experiencia</a></li>
+          <li><a href="#projects">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <section id="home" class="hero container">
+        <div class="hero__text">
+          <p class="kicker">Hello 👋</p>
+          <h1 class="hero__title">
+            I'm a web <span class="accent">Developer</span>
+          </h1>
+          <p class="hero__subtitle">
+            Creativa digital con enfoque estratégico y pasión por el diseño en
+            todas sus formas. Me especializo en diseño web front-end, diseño
+            gráfico y marketing digital, uniendo estética y funcionalidad para
+            generar resultados medibles.
+          </p>
+          <div class="hero__cta">
+            <a class="btn" href="#projects">Ver trabajo</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <img
+            src="https://media.licdn.com/dms/image/v2/D4D03AQGlPP9Z1Dymqg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1729790110068?e=1762387200&v=beta&t=djLvD_ZjG7ltl6VGLxpLOEUVkS77epefKk6UHV00aFM"
+            alt="Foto de Cristina"
+            width="auto"
+            height="auto"
+            loading="eager"
+          />
+          <figcaption class="visually-hidden"></figcaption>
+        </figure>
+      </section>
+    </header>
+
+    <main id="contenido">
+      <!-- About -->
+      <section id="about" class="section about container">
+        <h2>Sobre mi</h2>
+        <p>
+          🌐 Diseño Web: Formación en diseño web y desarrollo front-end: HTML,
+          CSS, WordPress, diseño responsive y experiencia con maquetadores
+          visuales.<br />
+          🚀 Desarrollo Full Stack: Actualmente ampliando mi perfil técnico con
+          un bootcamp intensivo en desarrollo web full stack en The Power:
+          JavaScript, Node.js, bases de datos (MongoDB, SQL), APIs REST y React.
+          <br />🎨 Diseño Gráfico: Especializada en branding y comunicación
+          visual, con dominio de Photoshop, Illustrator e InDesign.<br />
+          📈 Marketing Digital: Máster en Marketing Digital y Social Media, con
+          conocimientos en SEO, gestión de redes sociales y analítica web.
+          <br />📸 Amante de la fotografía e-commerce, enfocada en destacar el
+          valor visual de cada producto.
+        </p>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2 class="center">Skills</h2>
+          <ul class="skills__list" role="list" aria-label="Tecnologías">
+            <li><img src="assets/icons/html.png" alt="HTML5" /></li>
+            <li><img src="assets/icons/javascript.jpg" alt="JavaScript" /></li>
+            <li><img src="assets/icons/vscode.jfif" alt="VS Code" /></li>
+            <li><img src="assets/icons/node.svg" alt="Node.js" /></li>
+            <li><img src="assets/icons/github.jpg" alt="GitHub" /></li>
+            <li><img src="assets/icons/react.png" alt="React" /></li>
+            <li><img src="assets/icons/css.png" alt="CSS3" /></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Experience / Studies Tabs -->
+      <section id="xp" class="section section--violet">
+        <div class="container">
+          <div class="tabs" role="tablist" aria-label="Experience and Studies">
+            <button
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-experience"
+              id="tab-experience"
+              class="tab is-active"
+            >
+              <span class="tab__label">Experiencia</span>
+            </button>
+            <button
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-studies"
+              id="tab-studies"
+              class="tab"
+            >
+              <span class="tab__label underline">Estudios</span>
+            </button>
+          </div>
+
+          <div
+            tabindex="0"
+            role="tabpanel"
+            id="panel-experience"
+            aria-labelledby="tab-experience"
+            class="panel is-visible"
+          >
+            <ul class="stack" role="list">
+              <li>
+                <h3>Global Alumni</h3>
+                <p>
+                  Global Alumni es una Edtech especializada en el sector
+                  educativo.
+                </p>
+              </li>
+              <li>
+                <h3>Intervitrine</h3>
+                <p>
+                  Agencia de Marketing Digital especializada en Google Ads, SEO,
+                  SEM, Diseño Gráfico, Desarrollo Web, Social Ads y Community
+                  Manager.
+                </p>
+              </li>
+              <li>
+                <h3>Aura 21</h3>
+                <p>Agencia de comunicación promocional.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div
+            tabindex="0"
+            role="tabpanel"
+            id="panel-studies"
+            aria-labelledby="tab-studies"
+            class="panel"
+            hidden
+          >
+            <ul class="stack" role="list">
+              <li>
+                <h3>Máster diseño web</h3>
+                <p>
+                  HTML 5, CSS 3,WordPress, Dreamweaver, Brackets, Bootstrap,
+                  Responsive design
+                </p>
+              </li>
+              <li>
+                <h3>Máster Marketing digital y redes sociales</h3>
+                <p>
+                  Analítica web, Estrategia digital, SEO,SEM,Community Manager
+                </p>
+              </li>
+              <li>
+                <h3>Bootcamp Full stack</h3>
+                <p>
+                  Bootcamp intensivo en desarrollo web full stack HTML5, CSS3,
+                  JavaScript Node.js, MongoDB, SQL, APIs REST React
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section container">
+        <header class="section__head">
+          <h2>My projects</h2>
+        </header>
+
+        <ul class="cards" role="list">
+          <li class="card">
+            <div class="card__body">
+              <h3>Diferencia Legal</h3>
+              <p>
+                Consultora de Marketing, Comunicación Legal y Desarrollo de
+                Negocio, Marketing Jurídico, SEO/SEM, Diseño Web, y más.
+              </p>
+              <a
+                class="btn btn--sm"
+                href="https://diferencialegal.es/"
+                aria-disabled="true"
+                >Visitar</a
+              >
+            </div>
+          </li>
+          <li class="card">
+            <div class="card__body">
+              <h3>Global Alumni</h3>
+              <p>
+                La primera EdTech euroamericana del mundo, han construido un
+                modelo formativo basado en la innovación y la tecnología.
+              </p>
+              <a
+                class="btn btn--sm"
+                href="https://globalalumni.org/"
+                aria-disabled="true"
+                >Visitar</a
+              >
+            </div>
+          </li>
+          <li class="card">
+            <div class="card__body">
+              <h3>Intervitrine</h3>
+              <p>
+                Expertos en Marketing Digital, donde el servicio de consultoría
+                de marketing online es uno de los grandes pilares.
+              </p>
+              <a
+                class="btn btn--sm"
+                href="https://www.intervitrine.es/"
+                aria-disabled="true"
+                >Visitar</a
+              >
+            </div>
+          </li>
+          <li class="card">
+            <div class="card__body">
+              <h3>BEYUP</h3>
+              <p>
+                The Bunch es una marca propia de BEYUP, una tienda online de
+                venta de gafas de sol de moda y con licencias deportivas.
+              </p>
+              <a
+                class="btn btn--sm"
+                href="https://beyup.es/"
+                aria-disabled="true"
+                >Visitar</a
+              >
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Contact -->
+      <section id="contacto" class="section contact">
+        <div class="container contact__box">
+          <div class="contact__copy">
+            <h2>¿Hablamos?</h2>
+            <form class="pref">
+              <label>
+                <span>Estoy interesado en ...</span>
+                <select>
+                  <option>Ecommerce Website</option>
+                  <option>Data Base</option>
+                  <option>Landing Page</option>
+                  <option>Blog Website</option>
+                </select>
+              </label>
+            </form>
+          </div>
+          <form
+            class="form"
+            action="https://formspree.io/f/tu-id"
+            method="POST"
+          >
+            <label for="name">Nombre</label>
+            <input id="name" name="name" autocomplete="name" required />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="btn" type="submit">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>Designed and built by Cris with Love 💜​</small>
+      </div>
+    </footer>
+
+    <script type="module" src="/portfolio-cristina/js/main.js"></script>
+  </body>
+</html>
